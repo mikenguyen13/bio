@@ -20,19 +20,88 @@
     <loc>https://mikenguyen.netlify.app/courses/01-mizzou-mar4050-f21/</loc>
     <lastmod>2021-12-09T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://mikenguyen.netlify.app/categories/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/data-engineering/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/encoding/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/post/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/python/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/category/python/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/post/python-3-15-utf-8-windows/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/category/r/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/reproducibility/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tags/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/unicode/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/windows/</loc>
+    <lastmod>2026-11-10T17:45:00-08:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/software/regsensitivity/</loc>
+    <lastmod>2026-11-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/software/</loc>
+    <lastmod>2026-11-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/post/are-llm-benchmark-differences-statistically-significant/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/benchmarks/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/bootstrap/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/clustered-inference/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/data.table/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/duckdb/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/evaluation/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/hypothesis-testing/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/llm/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/tag/polars/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
+    <loc>https://mikenguyen.netlify.app/post/polars-2-0-row-order/</loc>
+    <lastmod>2026-10-25T12:00:00-07:00</lastmod>
+  </url><url>
     <loc>https://mikenguyen.netlify.app/tag/arrow/</loc>
     <lastmod>2026-09-30T18:30:00-07:00</lastmod>
   </url><url>
-    <loc>https://mikenguyen.netlify.app/categories/</loc>
-    <lastmod>2026-09-30T18:30:00-07:00</lastmod>
-  </url><url>
     <loc>https://mikenguyen.netlify.app/tag/csv/</loc>
-    <lastmod>2026-09-30T18:30:00-07:00</lastmod>
-  </url><url>
-    <loc>https://mikenguyen.netlify.app/tag/data.table/</loc>
-    <lastmod>2026-09-30T18:30:00-07:00</lastmod>
-  </url><url>
-    <loc>https://mikenguyen.netlify.app/</loc>
     <lastmod>2026-09-30T18:30:00-07:00</lastmod>
   </url><url>
     <loc>https://mikenguyen.netlify.app/tag/pandas/</loc>
@@ -44,22 +113,7 @@
     <loc>https://mikenguyen.netlify.app/post/parquet-vs-csv-in-r/</loc>
     <lastmod>2026-09-30T18:30:00-07:00</lastmod>
   </url><url>
-    <loc>https://mikenguyen.netlify.app/post/</loc>
-    <lastmod>2026-09-30T18:30:00-07:00</lastmod>
-  </url><url>
-    <loc>https://mikenguyen.netlify.app/category/python/</loc>
-    <lastmod>2026-09-30T18:30:00-07:00</lastmod>
-  </url><url>
-    <loc>https://mikenguyen.netlify.app/category/r/</loc>
-    <lastmod>2026-09-30T18:30:00-07:00</lastmod>
-  </url><url>
     <loc>https://mikenguyen.netlify.app/tag/readr/</loc>
-    <lastmod>2026-09-30T18:30:00-07:00</lastmod>
-  </url><url>
-    <loc>https://mikenguyen.netlify.app/tag/reproducibility/</loc>
-    <lastmod>2026-09-30T18:30:00-07:00</lastmod>
-  </url><url>
-    <loc>https://mikenguyen.netlify.app/tags/</loc>
     <lastmod>2026-09-30T18:30:00-07:00</lastmod>
   </url><url>
     <loc>https://mikenguyen.netlify.app/tag/clv/</loc>
@@ -81,9 +135,6 @@
     <lastmod>2026-09-12T11:00:00-07:00</lastmod>
   </url><url>
     <loc>https://mikenguyen.netlify.app/tag/conjoint-analysis/</loc>
-    <lastmod>2026-09-08T19:30:00-07:00</lastmod>
-  </url><url>
-    <loc>https://mikenguyen.netlify.app/tag/llm/</loc>
     <lastmod>2026-09-08T19:30:00-07:00</lastmod>
   </url><url>
     <loc>https://mikenguyen.netlify.app/tag/marketing-research/</loc>
@@ -153,9 +204,6 @@
     <lastmod>2025-05-07T13:43:00-07:00</lastmod>
   </url><url>
     <loc>https://mikenguyen.netlify.app/software/causalverse/</loc>
-    <lastmod>2023-08-17T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mikenguyen.netlify.app/software/</loc>
     <lastmod>2023-08-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://mikenguyen.netlify.app/tag/academic/</loc>
@@ -261,9 +309,6 @@
     <lastmod>2022-03-03T20:21:15-06:00</lastmod>
   </url><url>
     <loc>https://mikenguyen.netlify.app/post/move-or-copy-environment-in-python/</loc>
-    <lastmod>2022-02-15T20:46:03-06:00</lastmod>
-  </url><url>
-    <loc>https://mikenguyen.netlify.app/tag/python/</loc>
     <lastmod>2022-02-15T20:46:03-06:00</lastmod>
   </url><url>
     <loc>https://mikenguyen.netlify.app/tag/rstudio/</loc>

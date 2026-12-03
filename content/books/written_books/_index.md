@@ -8,10 +8,10 @@ summary: "Written Books" # Add a page description
 headless: false
 ---
 
-| Type | Public Access | Private Access |
-|------------------------|------------------------|------------------------|
-| Analysis | [Data Analysis](https://mike-data-analysis.share.connect.posit.cloud/)<br>(8K users / month,<br>Regularly Top [Bookdown](https://bookdown.org/) List)<br>[Advanced Data Analysis](https://advanced-data-analysis.netlify.app/)<br>[AI in action](https://mikenguyen13.github.io/ai_in_action/) | Meta Analysis<br> Text Analysis<br>Network Analysis<br>Survival Analysis<br>Agent-Based Modeling |
-| Domain | [Communication Theory](https://bookdown.org/mike/comm_theory/)<br>[Marketing Research](https://mike-marketing-research.share.connect.posit.cloud/) | [Social Science Theory](https://bookdown.org/mike/social-theory/)<br>Finance |
+| Type | Public Access |
+|------------------------|------------------------|
+| Analysis | [Data Analysis](https://mike-data-analysis.share.connect.posit.cloud/)<br>(8K users / month,<br>Regularly Top [Bookdown](https://bookdown.org/) List)<br>[Advanced Data Analysis](https://advanced-data-analysis.netlify.app/)<br>[Meta-Analysis](https://mikenguyen13.github.io/meta_analysis/)<br>[AI in action](https://mikenguyen13.github.io/ai_in_action/) |
+| Domain | [Communication Theory](https://bookdown.org/mike/comm_theory/)<br>[Marketing Research](https://mike-marketing-research.share.connect.posit.cloud/)<br>[Social Science Theory](https://mikenguyen13.github.io/social-theory/)<br>[Credit Scoring](https://mikenguyen13.github.io/credit_score/)<br>[Applying Tidy Finance with Python to Vietnam](https://mikenguyen13.github.io/tidy_finance_vn/) |
 
 <!-- 
 Want to support my books?
