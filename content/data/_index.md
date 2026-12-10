@@ -194,15 +194,15 @@ For data management (should be put under datasheet.md or the README.md file): se
 
 # Demographic Data
 
-- [Decennial Census](www.census.gov)
+- [Decennial Census](https://www.census.gov/)
 
-- [American Community Survey](www.census.gov/programs-surveys/acs/)
+- [American Community Survey](https://www.census.gov/programs-surveys/acs/)
 
-- [Current Population Survey](www.census.gov/cps)
+- [Current Population Survey](https://www.census.gov/programs-surveys/cps.html)
 
 - [Longitudinal Employment-Household Dynamics](https://lehd.ces.census.gov/)
 
-- [US Population Migration Data](www.irs.gov/uac/Tax-Stats-2)
+- [US Population Migration Data](https://www.irs.gov/statistics/soi-tax-stats-migration-data)
 
 - [US Bureau of Labor Statistics Data](https://www.bls.gov/data/)
 
@@ -609,7 +609,7 @@ For data management (should be put under datasheet.md or the README.md file): se
 
 # Politics
 
-- [Open Secret](https://www.opensecrets.org/): Elections and Fundraising Data
+- [OpenSecrets](https://www.opensecrets.org/): U.S. federal campaign contributions, PAC and outside spending, lobbying, and personal financial disclosures of members of Congress. [Bulk data](https://www.opensecrets.org/bulk-data) downloads need an account that OpenSecrets approves. State-level data is at [FollowTheMoney](https://www.followthemoney.org/).
 
 # Laws
 
@@ -726,7 +726,7 @@ For data management (should be put under datasheet.md or the README.md file): se
 
 - [NBA Baskeball](https://sports-statistics.com/sports-data/nba-basketball-datasets-csv-files/) 2000-2020
 
-- [Games data 2004-2020](NBA%20games%20data)
+- [Games data 2004-2020](https://www.kaggle.com/datasets/nathanlauga/nba-games)
 
 - [NBA Player Stat 2016-2024](https://www.nbastuffer.com/nba-stats/player/)
 

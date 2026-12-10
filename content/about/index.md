@@ -1,4 +1,5 @@
 ---
+title: About
 # Homepage
 
 type: widget_page

@@ -1,0 +1,15 @@
+# Netlify 301 redirects for pages that moved to a new URL.
+# Old builds left copies of these pages in public/. They were removed on
+# 2026-11-12, so these rules keep old links and search results working.
+
+/post/arrow/                                  /post/apache-arrow/                           301
+/post/r-rmarkdown/                            /post/hello-r-markdown/                       301
+/post/2015-07-23-r-rmarkdown/                 /post/hello-r-markdown/                       301
+/post/copyofr-rmarkdown/                      /post/hello-r-markdown/                       301
+/post/create-your-own-package/                /post/create-your-own-package-in-r/           301
+/post/fix-for-cannot-allocate-vecotr-of-size/ /post/fix-for-cannot-allocate-vector-of-size/ 301
+/post/jupyter/                                /post/display-jupyter-notebooks-with-academic/ 301
+/post/writing-technical-content/              /post/writing-technical-content-in-academic/  301
+/author/mike-nguyen/                          /author/mike-nguyen-phd/                      301
+/courses/mizzou-mar4050-f21/                  /courses/01-mizzou-mar4050-f21/               301
+/courses/mizzou-mar4050-s22/                  /courses/02-mizzou-mar4050-s22/               301

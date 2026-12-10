@@ -1,4 +1,5 @@
 ---
+title: Publications
 # Homepage
 type: widget_page
 

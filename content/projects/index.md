@@ -1,4 +1,5 @@
 ---
+title: Projects
 # Homepage
 type: widget_page
 
