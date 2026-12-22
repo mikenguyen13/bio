@@ -182,6 +182,9 @@ For data management (should be put under datasheet.md or the README.md file): se
 ### Technology Adoption
 
 - [The CHAT (Cross-country Historical Adoption of Technology) Dataset](https://www.nber.org/papers/w15319): [download](https://data.nber.org/data-appendix/w15319/README.TXT)
+- [Business Trends and Outlook Survey](https://www.census.gov/hfp/btos/data) by the U.S. Census Bureau: survey of U.S. businesses, including their use of AI
+- [Who Pays for AI?](https://whopaysfor.ai/) (Datta, Lambert, & Schneider, 2026): data pack on paid consumer AI subscriptions in the UK, from bank and card records
+- [Global AI Dataset, wave 2](https://doi.org/10.7910/DVN/CO99MB) by Jason Hung: country-level AI indicators compiled from public sources, 1946--2026. CC BY-NC
 
 # Academic Literature
 
@@ -303,6 +306,8 @@ For data management (should be put under datasheet.md or the README.md file): se
 
 - [q-factors](https://global-q.org/factors.html)
 
+- [Open Source Asset Pricing](https://www.openassetpricing.com/) (Chen & Zimmermann, 2022): firm-level predictors and long-short portfolio returns for cross-sectional anomalies, with code and R and Python download packages. The 2026 release moves to CRSP v2
+
 ## Risk
 
 - [Sustainalytics](https://www.sustainalytics.com/)
@@ -356,6 +361,7 @@ For data management (should be put under datasheet.md or the README.md file): se
 - [Unemployment rate](https://fred.stlouisfed.org/series/UNRATE): FRED Economic Data St. Louis FED
 - [EIA](https://www.eia.gov/opendata/): U.S. Energy Information Administration (also has API)
 - [International Financial Reforms:](https://www.imf.org/en/Publications/WP/Issues/2016/12/31/A-New-Database-of-Financial-Reforms-22485) 91 economies over 1973--2005
+- [GeoDep](https://www.cepii.fr/cepii/en/bdd_modele/bdd_modele_item.asp?id=41) by CEPII: import and export dependencies for every country by HS6 product, 2024 ([explorer](https://ofce.shinyapps.io/geodep/)). CC BY-NC-SA
 
 ## Pay Records/ Salary
 
@@ -650,6 +656,8 @@ For data management (should be put under datasheet.md or the README.md file): se
 - [Donorschoose](https://help.donorschoose.org/hc/en-us/articles/360047050214-Information-for-academic-researchers-data-scientists-and-developers): (free for researchers) public school teachers can ask for classroom donations.
 
 - [Education Data Partnership](https://www.ed-data.org/): access to K12 education data California.
+
+- [Education Data Center](https://www.eddatacenter.org/): U.S. state test results for grades 3--8 by state, district, and school
 
 - [College Enrollment Data by OpenSDP](https://opensdp.github.io/college-going-r)
 
