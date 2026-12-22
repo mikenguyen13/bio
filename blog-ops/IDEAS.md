@@ -46,6 +46,27 @@ The lanes, so "same family" is unambiguous:
 
 Lanes 3 and 4 are badly underweighted. Prefer them until the log balances.
 
+## TREND SCAN 2026-12-21 (from Best of Econtwitter and ASSIST Weekly #36)
+
+Last three live posts: benchmark ties (lane 3), Polars (lane 4), Python UTF-8 (lane 4), so a third
+lane 4 post in a row is blocked and lanes 1 to 3 are open. All papers below are under two
+months old and are working papers unless noted.
+
+- [ ] **1. Does switching away from TWFE change published findings? Depends on the field.** Lane 1.
+      Hull (arXiv 2610.39995) finds 12.0 to 14.9% sign reversals in economics. Proserpio (arXiv
+      2611.11003) finds 18.0 to 25.1% in Management Science and Marketing Science, mostly in
+      unbalanced panels. Angle to run: simulate an unbalanced staggered panel and show how `did`
+      defaults drop units. Follows up on the staggered rollouts post. Target query: did package
+      unbalanced panel.
+- [ ] **2. When should an A/B test listen to an AI forecast?** Lane 1 with lane 3. Kessler and
+      Taubinsky (arXiv 2612.02894), Vivalt (arXiv 2610.38883). Angle to run: a simulation of the
+      shrinkage estimator, showing the portfolio gain and the bias for any single test.
+- [ ] **3. AI subscriptions keep fewer customers than Netflix does.** Lane 2. Egan et al. (NBER
+      35953) for the US, Datta, Lambert, and Schneider for the UK, whose site has a data pack.
+      Pairs with the customer lifetime value post.
+- [ ] **4. Your null result probably fails an equivalence test.** Lane 1. Fitzgerald (MetaArXiv
+      d7sqr). Angle to run: TOST on a published-style null in R.
+
 ## TREND SCAN 2026-11-09 (for the week of 2026-11-09)
 
 Last three live posts: Parquet (lane 4), benchmark ties (lane 3), Polars (lane 4), so no lane is
