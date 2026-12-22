@@ -40,6 +40,7 @@ Please enjoy!!!
 - [The Singularity Is Near: When Humans Transcend Biology - Ray Kurzweil (2005)](https://books.google.com/books/about/The_Singularity_is_Near.html?id=88U6hdUi6D0C)
 - [The Singularity Is Nearer: When We Merge with AI - Ray Kurzweil (2024)](https://books.google.com/books/about/The_Singularity_Is_Nearer.html?id=xtYhEAAAQBAJ)
 - [Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity - Daron Acemoglu, Simon Johnson (2023)](https://books.google.com/books/about/Power_and_Progress.html?id=ttxfzwEACAAJ)
+- [Six Math Essentials - Terence Tao (2026)](https://www.simonsfoundation.org/news/quanta-books-releases-six-math-essentials-by-terence-tao/)
 
 <br>
 
